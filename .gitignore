@@ -1,0 +1,24 @@
+# Banco de dados com tokens dos celulares — NUNCA commitar
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+dados/
+
+# Binários de instalação — referencie o link oficial do Python
+requisitos/
+*.exe
+*.msi
+
+# Logs e diagnóstico
+*.log
+diag_*.txt
+
+# Backups gerados pelo desinstalador
+*_Backup/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env

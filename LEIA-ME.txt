@@ -1,0 +1,3 @@
+Esta pasta fica vazia no pacote.
+O banco authqr.db real e criado na maquina instalada.
+Nao distribuir banco de teste/pareamento junto com o instalador.
